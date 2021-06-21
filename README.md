@@ -1,0 +1,8 @@
+👻 Hey!
+
+<img align="right" width="500" src="https://github-readme-stats-sigma-five.vercel.app/api?username=naheeju&show_icons=true&theme=transparent&show_rank=true" />
+
+I am a professional Android Developer and a Software Architect.
+
+- 🔭 I’m starting a business in **Indonesia.**
+- 🌱 I'm currently working on **Netra** Dual Stack (IPv4 & IPv6) network tools.
