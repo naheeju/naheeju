@@ -1,6 +1,6 @@
 👻 Hey!
 
-<img align="right" width="500" src="https://github-readme-stats-sigma-five.vercel.app/api?username=naheeju&show_icons=true&theme=transparent&show_rank=true" />
+<img align="right" width="500" src="https://github-readme-stats-one-bice.vercel.app/api?username=naheeju&show_icons=true&theme=transparent&show_rank=true" />
 
 I am a professional Android Developer and a Software Architect.
 
